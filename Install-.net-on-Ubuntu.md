@@ -10,3 +10,6 @@ sudo apt-get update
 sudo apt-get install -y dotnet-host
 
 sudo apt-get install -y dotnet-sdk-8.0
+
+# References
+https://stackoverflow.com/questions/77498786/unable-to-locate-package-dotnet-sdk-8-0
